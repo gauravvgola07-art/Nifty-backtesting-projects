@@ -16,7 +16,7 @@ from SmartApi import SmartConnect
 API_KEY = "AcurxbOr"
 CLIENT_ID = "AAcl825463"
 PIN = "1019"
-TOTP_SECRET = "7VXYSWVGRYJRPPVKDHTSTK3XK4"
+TOTP_SECRET = "7VXYSWVGRYJ*****DHTSTK3XK4"
 
 
 # ============================================================
