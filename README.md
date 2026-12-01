@@ -31,6 +31,18 @@ This repository contains Python-based backtesting projects focused on NIFTY 50 m
 - NumPy
 - Technical Analysis
 - Visual Studio Code
+  
+#### How to Run
+
+1. Clone or download this repository.
+2. Install the required Python libraries.
+3. Open the project in Visual Studio Code.
+4. Configure the historical market-data file path.
+5. Run the selected Python backtesting script.
+
+## Disclaimer
+
+These projects are for educational and research purposes. Backtesting results do not guarantee future performance.
 
 ## Disclaimer
 These projects are for educational and research purposes. Backtested results do not guarantee future performance.
