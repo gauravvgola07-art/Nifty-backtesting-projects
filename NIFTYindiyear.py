@@ -13,9 +13,9 @@ from SmartApi import SmartConnect
 # ANGEL ONE LOGIN DETAILS
 # ============================================================
 
-API_KEY = "AcurxbOr"
-CLIENT_ID = "AAcl825463"
-PIN = "1019"
+API_KEY = "Acur****"
+CLIENT_ID = "AAcl82****"
+PIN = "****"
 TOTP_SECRET = "7VXYSWVGRYJ*****DHTSTK3XK4"
 
 
